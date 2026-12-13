@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Version: 0.1.26
+# Version: 0.1.27
 # =============================================================================
 # ubp-bootstrap -- put a new machine on the ubp rails (ADR-006).
 #
@@ -22,7 +22,7 @@ set -euo pipefail
 trap 'echo "Gracefully stopped by user (exit 130)." >&2; exit 130' INT
 
 # Set by bootstrap/make-release.sh when a release is cut. A bootstrap tag installs exactly one ubp tag.
-UBP_TAG='v0.1.26'
+UBP_TAG='v0.1.27'
 UBP_REPO='FpTargeT/uniform_bash_prompt_kit'
 UBP_DIR="$HOME/.local/share/ubp"
 
